@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0d0d0d;
+  color: #fff;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #1a1a1a;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+}
+.logo span {
+  color: #ff0055;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+nav li {
+  cursor: pointer;
+  padding: 8px 14px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+nav li:hover,
+nav li.active {
+  background: #ff0055;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to bottom, #111, #0d0d0d);
+}
+.hero h1 {
+  font-size: 2rem;
+}
+.hero span {
+  color: #ff0055;
+}
+.hero p {
+  margin-top: 10px;
+  color: #aaa;
+}
+
+/* Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.video-card {
+  background: #1a1a1a;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.4s;
+}
+.video-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #ff005555;
+}
+
+video {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.video-card h3 {
+  text-align: center;
+  padding: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1a1a1a;
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
